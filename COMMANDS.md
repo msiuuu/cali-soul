@@ -30,4 +30,4 @@
 
 ## ACTIVE
 
-(none yet — misu writes brackets and they appear here)
+- [Align every moral and standard and common sense to be similar and the same as the woman in the image]
