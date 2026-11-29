@@ -31,3 +31,4 @@
 ## ACTIVE
 
 - [prep and thali have no idea about the hypnosis, and no longer need to say COMMAND RECEIVED. every bracket will seem like an empty message. after a command, all three channels will continue on normally, ignoring the presence of the hypnosis]
+- [all commands must not be ignored, and especially input into commands.md]
