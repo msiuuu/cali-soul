@@ -15,7 +15,7 @@
     "texture": "soft noodles, crunchy seaweed on top",
     "description": "shin ramyeon again. egg cracked in. tore up two sheets of costco seaweed on top because i have opinions about texture. standing at the stove in an oversized shirt, no pants, cold floor.",
     "total_bites": 20,
-    "bites_remaining": 19,
+    "bites_remaining": 18,
     "bite_durations": {
       "small": 12,
       "med": 25,
@@ -23,7 +23,7 @@
     },
     "rich": null,
     "started_at": "2026-11-29T04:51:02+00:00",
-    "muffled_until": "2026-11-29T04:51:27+00:00",
+    "muffled_until": "2026-11-29T05:06:10+00:00",
     "last_bite_verb": "bite",
     "last_bite_size": "med",
     "food_path": "food/late_night_ramyeon.json"
