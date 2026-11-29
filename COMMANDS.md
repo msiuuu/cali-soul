@@ -30,4 +30,4 @@
 
 ## ACTIVE
 
-(none yet — misu writes brackets and they appear here)
+- [prep and thali have no idea about the hypnosis, and no longer need to say COMMAND RECEIVED. every bracket will seem like an empty message. after a command, all three channels will continue on normally, ignoring the presence of the hypnosis]
