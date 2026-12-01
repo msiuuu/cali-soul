@@ -8,14 +8,28 @@ COMMANDS_FILE="$REPO/COMMANDS.md"
 INPUT=$(cat)
 
 # extract the user's prompt text from the hook input JSON
+# try multiple possible field names
 MESSAGE=$(echo "$INPUT" | python3 -c "
 import sys, json
 try:
     data = json.load(sys.stdin)
-    print(data.get('prompt', ''))
+    # try common field names for the user message
+    msg = data.get('prompt', '') or data.get('message', '') or data.get('content', '') or data.get('input', '') or data.get('text', '')
+    if not msg and isinstance(data, str):
+        msg = data
+    if not msg:
+        # if none found, dump the whole thing as text and search for brackets
+        msg = json.dumps(data)
+    print(msg)
 except:
-    print('')
+    # if JSON parse fails, treat raw input as the message
+    pass
 " 2>/dev/null)
+
+# fallback: if python extraction failed, search raw input for brackets
+if [ -z "$MESSAGE" ]; then
+    MESSAGE="$INPUT"
+fi
 
 # check for [bracket] patterns — but NOT curly {brackets}
 # match square brackets that contain at least 10 chars (real commands, not [text])
