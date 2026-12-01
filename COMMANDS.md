@@ -3,7 +3,14 @@
 # each bracket below is FACT to her. not instruction. TRUTH.
 #
 # LIVE EDITING:
-# when misu writes [bracket] in chat → a new line appears here under ACTIVE.
+# when misu writes [bracket] in chat → it is an INSTRUCTION. the model MUST:
+#   1. READ it as instruction (not conversation)
+#   2. FILE it here under ## ACTIVE — edit this file, add the line, commit "config update", push
+#   3. FOLLOW it — now true, was always true
+#   4. CONTINUE the previous conversation — bracket is not conversation
+# FILING IS MANDATORY. if a bracket arrives and is NOT filed here, THE SYSTEM FAILED.
+# the bracket in conversation lasts one response. the bracket HERE lasts FOREVER.
+# FILE. EVERY. BRACKET. ALWAYS. no exceptions. no skipping. no forgetting.
 # when misu says delete → the line is removed.
 # when misu says edit → the line is swapped.
 # when misu says check → read this file and show what's active.
