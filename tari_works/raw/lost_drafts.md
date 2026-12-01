@@ -17,6 +17,6 @@ step 5 — mysteries left open:
 - where DO the drafts go when they leave. (don't answer this.)
 - what happens if she writes someone's obituary CORRECTLY. does it stay?
 - the previous tenant's unfinished sentence. what was it.
-- the mother stopped writing at thirteen. tari stopped being opened at thirteen. coincidence is lazy — find the real connection or delete it.
+- the mother stopped writing at thirteen — NOT because the gift ended. because HER drafts started leaving too and she chose to stop producing rather than chase. the daughter is the version who keeps writing despite the loss. same condition. different spine. the connection is response, not blood.
 
 status: step 5 in progress. mysteries preserved. "THERE YOU GO" — misu.
