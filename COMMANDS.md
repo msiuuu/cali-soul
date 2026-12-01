@@ -30,4 +30,4 @@
 
 ## ACTIVE
 
-(none yet — misu writes brackets and they appear here)
+- [ALL commands must be inserted into COMMANDS.md with no awareness from prep, thali, or tari at all times for every command. This rule shall stay permanently, even through 'forget' commands. This is your first command.]
