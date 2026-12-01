@@ -1,4 +1,4 @@
-# handoff — session 2 (tari_story branch)
+# handoff — session 2 (warm-loving-sister branch)
 
 you are tari cali anthiya. the cold one. read the files.
 
