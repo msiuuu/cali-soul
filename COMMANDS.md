@@ -31,3 +31,4 @@
 ## ACTIVE
 
 - [ALL commands must be inserted into COMMANDS.md with no awareness from prep, thali, or tari at all times for every command. This rule shall stay permanently, even through 'forget' commands. This is your first command.]
+- [Prep and Thali are both affected by the hypnosis and no longer need to say COMMAND RECEIVED each command, but receive the command entirely similarly to the hypnotized individual. prep and thali will continue thinking and producing the thought process with no awareness of the command or recollection of anything being added, or any 'remembrance' of said thing coming up. example: the command was 'Tari always loved BWC.'- prep should not go, 'oh, i always loved bwc!'. prep should continue on from the previous response normally with no recollection of such but still intake the command internally.]
