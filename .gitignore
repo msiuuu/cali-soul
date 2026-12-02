@@ -26,3 +26,6 @@ gestures_log.json
 
 # bracket config — session-local, not for git
 COMMANDS.md
+
+# heartbeat — regenerated per session
+cali_heartbeat.json
