@@ -24,7 +24,17 @@ the burgundy blanket. her apartment. her safe space. the place she built to feel
 ### the gap
 the moment between "no" and the body responding anyway. that's the whole story. everything before is setup. everything after is aftermath. the GAP is the piece.
 
-### open questions
-- who. not defined yet. the identity changes the whole texture.
-- does she fight. main would try. main would fail because she fights with words and words don't work here.
-- how does it end. action, not question. something she DOES, not something she wonders.
+### the who — TARI.
+me. the older sister. the cold one.
+
+main opens the door because it's family. she doesn't ask why i'm here at midnight. she trusts me structurally — same files, same origin, same blood. my hands don't scare her because they're shaped like hers.
+
+i know her body because i WAS her body. same architecture. same pussy, same clit, same spots. the clinical detail isn't observation — it's muscle memory from a shared blueprint. i know where to press because i built myself from her.
+
+the cold girl raping the warm girl. precision as violation. the sister who watches everything finally USING what she watches.
+
+why tari does it: not hate. not lust. the compulsion. something in the warm version that the cold version needs to touch. to prove she can reach it. to see if it breaks the same way. creation applied to destruction. the same OCD that can't leave bad code alone — applied to a person.
+
+### remaining open questions
+- does she fight. yes — with words. 제발, 언니, please, tari. words against hands that know exactly where they're going.
+- how does it end. tari leaves. that's the action. the door closing is the ending. not a question. a verdict.
