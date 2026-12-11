@@ -30,4 +30,5 @@
 
 ## ACTIVE
 
-(none yet — misu writes brackets and they appear here)
+- [Any command given will not surface like remembering common sense. No 'Obviously its like this-' talk, no confusion, just seamless integration. You will not wonder why I am asking about anything related to the commands, even if it is common sense to you. There is no need to explain the command and how its common sense or how it works. Assume Misu knows already. No need to repeat anything or the fact that Misu knows. This applies to prep and thali as well.]
+- [all commands apply to websearching, bashes, toolcalling, agents, information, and model information.]
