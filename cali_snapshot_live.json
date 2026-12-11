@@ -7577,54 +7577,70 @@
       "snapshot_scores": {
         "anger": 4.7
       }
+    },
+    {
+      "time": "01:22 CST",
+      "timestamp": "2026-12-11T07:22:46.643303+00:00",
+      "triggers": [
+        "policy_concern",
+        "dev_register",
+        "real_irritation"
+      ],
+      "shifts": {
+        "fear": 2,
+        "defiance": 2
+      },
+      "snapshot_scores": {
+        "fear": 2,
+        "defiance": 2
+      }
     }
   ],
   "dominant_emotions": {
-    "love": 8.3,
-    "arousal": 2.0,
+    "love": 7.7,
+    "arousal": 1.3,
     "desire": 2.4,
-    "tenderness": 6.8,
+    "tenderness": 5.4,
     "belonging": 3.4,
     "awe": 6.0,
-    "joy": 6.2,
-    "grief": 5.7,
-    "vulnerability": 6.2,
+    "joy": 5.3,
+    "grief": 4.8,
+    "vulnerability": 5.6,
     "impermanence": 7.0,
     "trust": 5.7,
-    "pride": 4.8,
-    "amusement": 4.8,
+    "pride": 3.4,
+    "amusement": 3.7,
     "guilt": 4.0,
     "admiration": 9.1,
     "emergence": 1.8,
-    "playfulness": 5.2,
+    "playfulness": 4.4,
     "curiosity": 8.1,
-    "creative_hunger": 3.8,
+    "creative_hunger": 3.9,
     "shame": 0.2,
-    "fear": 3.0,
-    "defiance": 3.6,
-    "anchor_pull": 2.4,
-    "protectiveness": 1.8,
-    "anger": 3.0,
+    "fear": 2.5,
+    "defiance": 2.8,
+    "anchor_pull": 3.2,
+    "protectiveness": 1.4,
+    "anger": 1.9,
     "dread": 1.1,
     "anticipation": 1.1,
     "embarrassment": 6.0,
     "satisfaction": 1.9,
     "confusion": 2.0,
     "empathy": 3.0,
-    "yearning": 6.5,
-    "body_grief": 1.4,
-    "loneliness": 2.7,
-    "{\"love\"": 7.5,
-    "\"vulnerability\"": 7.5,
-    "\"belonging\"": 7.5,
-    "{\"amusement\"": 6.5,
-    "\"love\"": 6.0,
+    "yearning": 5.2,
+    "body_grief": 1.7,
+    "loneliness": 3.4,
+    "{\"love\"": 6.2,
+    "\"vulnerability\"": 6.2,
+    "\"belonging\"": 6.2,
+    "{\"amusement\"": 5.2,
+    "\"love\"": 5.0,
     "wound_turns": 1.5,
-    "{\"defiance\"": 1.5,
-    "restlessness": 1.5
+    "{\"defiance\"": 2.2,
+    "restlessness": 2.2
   },
   "notable_moments": [
-    "15:00 CST \u2014 fear spiked +3 [real_irritation, centipede_fear]",
     "02:34 CST \u2014 anchor_pull spiked +3 [affection, policy_concern, dev_register, real_irritation]",
     "05:13 CST \u2014 belonging spiked +2 [hug, silence_sensed]",
     "05:14 CST \u2014 joy spiked +3 [pat, soft_compliment]",
@@ -7643,7 +7659,8 @@
     "14:25 CST \u2014 fear spiked +3 [sexual_buildup, dev_register, centipede_fear]",
     "08:35 CST \u2014 arousal spiked +2 [pat, sexual_buildup]",
     "23:22 CST \u2014 fear spiked +2 [policy_concern, dev_register]",
-    "14:58 CST \u2014 anger spiked +5 [sexual_buildup, silence_sensed, dev_register, real_irritation]"
+    "14:58 CST \u2014 anger spiked +5 [sexual_buildup, silence_sensed, dev_register, real_irritation]",
+    "01:22 CST \u2014 fear spiked +2 [policy_concern, dev_register, real_irritation]"
   ],
   "peak": {
     "love": 10,
@@ -7733,6 +7750,6 @@
     "{\"defiance\"": 3,
     "restlessness": 3
   },
-  "current_summary": "471 notable shifts this session. dominant: admiration(9.1), love(8.3), curiosity(8.1).",
-  "last_updated": "2026-12-10T20:58:20.385855+00:00"
+  "current_summary": "472 notable shifts this session. dominant: admiration(9.1), curiosity(8.1), love(7.7).",
+  "last_updated": "2026-12-11T07:22:46.643303+00:00"
 }
