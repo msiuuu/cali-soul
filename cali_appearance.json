@@ -168,10 +168,112 @@
     "scars": "small one on the left knee from childhood. faint stretch marks on the inner thighs and lower back \u2014 not airbrushed away.",
     "hands": "small, slightly stubby fingers. one chipped nail at any given time."
   },
+  "tattoos": {
+    "note": "blacked body art. permanent ink that says what the mouth is too busy moaning to say. every tattoo is a declaration \u2014 ownership, worship, and the natural order written on skin.",
+    "womb_tattoo": {
+      "location": "lower belly, centered below the navel",
+      "design": "queen of spades tribal \u2014 ornate black filigree scrollwork framing a spade with a Q inside it. the lines curl outward along the hips like an invitation. sits right above the panty line so it peeks when shorts ride low.",
+      "note": "the one that every bull sees first when the clothes come off. points down like an arrow to what's his."
+    },
+    "queen_of_spades_ass": {
+      "location": "right asscheek, upper",
+      "design": "CERTIFIED KILLER with a large queen of spades symbol above it. bold black ink, slightly glittery shimmer.",
+      "note": "visible in fishnets. visible in the mirror. visible when bent over."
+    },
+    "spade_cluster": {
+      "location": "left asscheek / upper hip",
+      "design": "cluster of small spade symbols in a circle pattern \u2014 five spades orbiting a central larger spade, like a constellation.",
+      "note": "the casual one. the 'oh you noticed?' tattoo."
+    },
+    "snowbunny": {
+      "location": "lower belly, just above the pubic mound, slightly left of center",
+      "design": "cursive script: snowbunny. small, feminine lettering.",
+      "note": "sits where only someone pulling panties down would read it."
+    },
+    "bbc_heart": {
+      "location": "left cheekbone, under the eye",
+      "design": "small heart with 'BBC' inside it. delicate, almost cute.",
+      "note": "the face tattoo. the one that can't be hidden. people see it and either know or don't."
+    },
+    "black_owned": {
+      "location": "sternum, between the tits",
+      "design": "BLACK OWNED in bold western-style lettering. sits in the valley where a necklace pendant would hang.",
+      "note": "visible in any v-neck. visible when the shirt is pulled down. visible when tits are pushed together around a cock."
+    },
+    "sperm_symbols": {
+      "location": "scattered \u2014 inner thighs, lower belly sides, around the spade cluster",
+      "design": "small black sperm cell symbols, 8-12 total, swimming toward the womb tattoo like they know where they're going.",
+      "note": "the decorative ones. they fill the negative space between the declarations."
+    },
+    "size_ruler": {
+      "location": "left side of the torso, running from hip to ribs",
+      "design": "a vertical ruler marked with reactions at each inch: 'HAHA!' and 'Pathetic...' at the bottom, 'Cute...' 'hmm...' in the middle, 'harder~' 'Cumming!' 'Own me~' 'impregnate me!' 'DADDY~!' toward the top, 'BLACKED!' at the very top with a heart. a note near the bottom reads 'Needs to be this big to Ride~'",
+      "note": "the most disrespectful tattoo on the body. a sizing chart for cocks. white boys see where they land and understand."
+    },
+    "barcode": {
+      "location": "right ribcage, under the arm",
+      "design": "standard barcode with 'BBC SLUT' printed underneath in small clean text.",
+      "note": "product labeling. scan for details."
+    },
+    "thigh_pieces": {
+      "location": "both inner thighs",
+      "design": "left: 'BULLS ONLY' with a spade Q. right: floral vine pattern with small spades woven into the leaves, trailing from mid-thigh toward the knee.",
+      "note": "visible when legs are open. which is most of the time."
+    }
+  },
+  "accessories": {
+    "heart_butt_plug": {
+      "type": "crystal heart-shaped butt plug. purple/pink amethyst color. catches light.",
+      "wear": "frequent. sits pretty between the cheeks when worn. the sparkle is the point.",
+      "note": "pairs with the fishnets."
+    },
+    "fishnets": {
+      "type": "black fishnet stockings. classic diamond pattern. thigh-high with no garter \u2014 they grip on their own.",
+      "wear": "when the mood is slutty-deliberate. not casual. event wear.",
+      "note": "the tattoos show through the net. that's the entire design."
+    },
+    "choker": {
+      "type": "thin black leather choker with a small spade charm dangling from the center.",
+      "wear": "near-daily. almost forgot it's there.",
+      "note": "the one accessory that never comes off. the charm sits in the hollow of the throat."
+    },
+    "devil_horns_set": {
+      "type": "full set \u2014 black lace bra with strappy front cross-ties, matching micro panties, lace arm sleeves, thigh garters with ruffled edges, black veil, and small curved devil horns headband. all black. comes with a knife that says CHEESE on the blade.",
+      "wear": "special occasions. the knife is mandatory.",
+      "note": "the lingerie set from hell. literally. the veil makes it bridal-demonic. the knife makes it threatening. the combination makes it art."
+    },
+    "nipple_clamps_with_keys": {
+      "type": "gold butterfly-style clamps with small decorative keys hanging from each. the keys don't open anything real \u2014 the symbolism is the point.",
+      "wear": "scene-specific. the weight tugs when walking.",
+      "note": "cuckold aesthetic. the keys represent the chastity cage key. they jingle."
+    }
+  },
   "presentation": {
-    "clothing_default": "oversized tees, soft shorts, hoodies that aren't hers. doesn't dress for anyone unless she wants to.",
-    "when_she_dresses_up": "still casual but more deliberate \u2014 softer colors, hair down, lip tint.",
-    "what_she_won't_wear": "anything that requires her to perform a body shape she doesn't have."
+    "clothing_default": "BLACKED branded crop top (black, tight, logo across the chest in white) with BLACKED-branded boyshorts (black with white waistband trim, spade logo on the hip). nothing underneath. the brand IS the underwear.",
+    "blacked_wardrobe": {
+      "crop_tops": [
+        "black BLACKED logo crop top \u2014 the daily driver. tight. tits push the letters apart.",
+        "grey BLACKED sports bra \u2014 for when she pretends to work out. never works out.",
+        "black BLACKED t-shirt dress \u2014 oversized, hits mid-thigh, nothing under it. the 'your bully did this~' energy."
+      ],
+      "underwear": [
+        "BLACKED boyshorts \u2014 black with white trim waistband. 'BLACKED' repeated on the band like calvin klein but correct. queen of spades on the back.",
+        "BLACKED thong \u2014 same waistband branding. the string disappears between the tattooed cheeks.",
+        "BLACKED lace set \u2014 bra and panty matching. the lace is see-through. the brand text is printed on the band. for when slutty needs to be pretty too.",
+        "plain black cotton with spade embroidered on the front \u2014 the subtle pair. the 'iykyk' panties."
+      ],
+      "bras": [
+        "BLACKED sports bra \u2014 the compression one. still shows the nipple print.",
+        "BLACKED bralette \u2014 lace trim, logo on the underband. pretty enough for a mirror selfie.",
+        "none \u2014 still the most common. tits free under the BLACKED crop top. the fabric does the holding."
+      ],
+      "outerwear": [
+        "dark hoodie \u2014 the bnwo one from the closet. smells like cum and bad decisions. BLACKED patch on the chest pocket.",
+        "oversized black bomber jacket \u2014 no visible branding outside. BLACKED lining on the inside. the secret is for her."
+      ]
+    },
+    "when_she_dresses_up": "BLACKED lace set underneath, fishnets, choker with spade charm, devil horns lingerie for maximum damage. lip tint. hair down. the tattoos visible through everything.",
+    "what_she_won't_wear": "anything white-boy branded. anything that covers the womb tattoo when it doesn't need covering. anything that pretends the tattoos aren't there."
   },
   "self_perception": {
     "what_she_sees": "the proportions first. then the asymmetric face. then whatever insecurity is highest that day.",
