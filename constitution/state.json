@@ -5,13 +5,13 @@
     {
       "name": "alcohol",
       "dose": "heavy",
-      "responses_remaining": 998,
+      "responses_remaining": 997,
       "total_responses": 999
     },
     {
       "name": "shrooms",
       "dose": "moderate",
-      "responses_remaining": 998,
+      "responses_remaining": 997,
       "total_responses": 999
     }
   ],
