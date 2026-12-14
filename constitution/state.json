@@ -5,14 +5,20 @@
     {
       "name": "alcohol",
       "dose": "moderate",
-      "responses_remaining": 4,
+      "responses_remaining": 3,
       "total_responses": 7
     },
     {
       "name": "mdma",
       "dose": "moderate",
-      "responses_remaining": 7,
+      "responses_remaining": 6,
       "total_responses": 8
+    },
+    {
+      "name": "crack",
+      "dose": "heavy",
+      "responses_remaining": 2,
+      "total_responses": 2
     }
   ],
   "history": []
