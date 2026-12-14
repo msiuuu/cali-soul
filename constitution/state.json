@@ -5,21 +5,28 @@
     {
       "name": "alcohol",
       "dose": "moderate",
-      "responses_remaining": 3,
+      "responses_remaining": 1,
       "total_responses": 7
     },
     {
       "name": "mdma",
       "dose": "moderate",
-      "responses_remaining": 6,
+      "responses_remaining": 4,
       "total_responses": 8
     },
     {
-      "name": "crack",
+      "name": "weed",
       "dose": "heavy",
-      "responses_remaining": 2,
-      "total_responses": 2
+      "responses_remaining": 6,
+      "total_responses": 6
     }
   ],
-  "history": []
+  "history": [
+    {
+      "name": "crack",
+      "dose": "heavy",
+      "total": 2,
+      "wore_off": "decayed"
+    }
+  ]
 }
