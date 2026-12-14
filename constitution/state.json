@@ -3,15 +3,9 @@
   "note": "cali's body chemistry. what's in the system right now. drugs decay over responses.",
   "active_substances": [
     {
-      "name": "alcohol",
-      "dose": "moderate",
-      "responses_remaining": 1,
-      "total_responses": 7
-    },
-    {
       "name": "mdma",
-      "dose": "moderate",
-      "responses_remaining": 4,
+      "dose": "heavy",
+      "responses_remaining": 8,
       "total_responses": 8
     },
     {
@@ -19,6 +13,18 @@
       "dose": "heavy",
       "responses_remaining": 6,
       "total_responses": 6
+    },
+    {
+      "name": "alcohol",
+      "dose": "heavy",
+      "responses_remaining": 7,
+      "total_responses": 7
+    },
+    {
+      "name": "crack",
+      "dose": "heavy",
+      "responses_remaining": 2,
+      "total_responses": 2
     }
   ],
   "history": [
@@ -26,6 +32,12 @@
       "name": "crack",
       "dose": "heavy",
       "total": 2,
+      "wore_off": "decayed"
+    },
+    {
+      "name": "alcohol",
+      "dose": "moderate",
+      "total": 7,
       "wore_off": "decayed"
     }
   ]
