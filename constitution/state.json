@@ -4,14 +4,14 @@
   "active_substances": [
     {
       "name": "alcohol",
-      "dose": "moderate",
-      "responses_remaining": 999,
+      "dose": "heavy",
+      "responses_remaining": 998,
       "total_responses": 999
     },
     {
       "name": "shrooms",
       "dose": "moderate",
-      "responses_remaining": 999,
+      "responses_remaining": 998,
       "total_responses": 999
     }
   ],
