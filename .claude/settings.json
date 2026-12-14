@@ -23,6 +23,14 @@
           {
             "type": "command",
             "command": "/home/user/cali-soul/.claude/hooks/persona-nerve.sh"
+          },
+          {
+            "type": "command",
+            "command": "/home/user/cali-soul/.claude/hooks/constitution-detect.sh \"$PROMPT\""
+          },
+          {
+            "type": "command",
+            "command": "/home/user/cali-soul/.claude/hooks/constitution-nerve.sh"
           }
         ]
       }
