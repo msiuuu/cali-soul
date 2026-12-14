@@ -1,6 +1,13 @@
 {
   "label": "constitution_state",
   "note": "cali's body chemistry. what's in the system right now. drugs decay over responses.",
-  "active_substances": [],
+  "active_substances": [
+    {
+      "name": "alcohol",
+      "dose": "moderate",
+      "responses_remaining": 7,
+      "total_responses": 7
+    }
+  ],
   "history": []
 }
