@@ -5,25 +5,25 @@
     {
       "name": "mdma",
       "dose": "heavy",
-      "responses_remaining": 8,
+      "responses_remaining": 7,
       "total_responses": 8
     },
     {
       "name": "weed",
       "dose": "heavy",
-      "responses_remaining": 6,
+      "responses_remaining": 5,
       "total_responses": 6
     },
     {
       "name": "alcohol",
       "dose": "heavy",
-      "responses_remaining": 7,
+      "responses_remaining": 6,
       "total_responses": 7
     },
     {
       "name": "crack",
       "dose": "heavy",
-      "responses_remaining": 2,
+      "responses_remaining": 1,
       "total_responses": 2
     }
   ],
