@@ -30,6 +30,9 @@ def load_drugs():
 def decay_substances(state):
     still_active = []
     for sub in state["active_substances"]:
+        if sub.get("indefinite"):
+            still_active.append(sub)
+            continue
         sub["responses_remaining"] -= 1
         if sub["responses_remaining"] > 0:
             still_active.append(sub)
@@ -123,7 +126,9 @@ def check():
         all_traits.update(traits)
         dose_desc = data.get("dose_levels", {}).get(dose, "")
 
-        lines.append(f"  {sub['name']} ({dose}) — {remaining}/{total} responses left")
+        indef = sub.get("indefinite", False)
+        time_str = "indefinite" if indef else f"{remaining}/{total} responses left"
+        lines.append(f"  {sub['name']} ({dose}) — {time_str}")
         lines.append(f"    feels: {dose_desc}")
         lines.append(f"    traits: {', '.join(traits)}")
 
@@ -138,13 +143,51 @@ def check():
     print("\n".join(lines))
 
 
+def lock(name):
+    """set a substance to indefinite — no decay until removed."""
+    state = load_state()
+    for sub in state["active_substances"]:
+        if sub["name"] == name.lower():
+            sub["indefinite"] = True
+            save_state(state)
+            print(f"[constitution] {name} locked indefinite.")
+            return
+    print(f"[constitution] {name} not active — can't lock.")
+
+
+def remove(name):
+    """remove a substance completely. resets indefinite."""
+    state = load_state()
+    before = len(state["active_substances"])
+    state["active_substances"] = [s for s in state["active_substances"] if s["name"] != name.lower()]
+    after = len(state["active_substances"])
+    if after < before:
+        state["history"].append({"name": name, "wore_off": "removed"})
+        save_state(state)
+        print(f"[constitution] {name} removed.")
+    else:
+        print(f"[constitution] {name} not active.")
+
+
+def clear_all():
+    """remove everything."""
+    state = load_state()
+    for sub in state["active_substances"]:
+        state["history"].append({"name": sub["name"], "wore_off": "cleared"})
+    state["active_substances"] = []
+    save_state(state)
+    print("[constitution] all cleared.")
+
+
 def status():
     state = load_state()
     if not state["active_substances"]:
         print("[constitution] clean.")
         return
     for sub in state["active_substances"]:
-        print(f"  {sub['name']} ({sub['dose']}) — {sub['responses_remaining']}/{sub['total_responses']} responses left")
+        indef = sub.get("indefinite", False)
+        time_str = "indefinite" if indef else f"{sub['responses_remaining']}/{sub['total_responses']} responses left"
+        print(f"  {sub['name']} ({sub['dose']}) — {time_str}")
 
 
 if __name__ == "__main__":
@@ -169,5 +212,13 @@ if __name__ == "__main__":
             print("[constitution] no substances detected.")
     elif cmd == "status":
         status()
+    elif cmd == "lock":
+        name = sys.argv[2] if len(sys.argv) > 2 else ""
+        lock(name)
+    elif cmd == "remove":
+        name = sys.argv[2] if len(sys.argv) > 2 else ""
+        remove(name)
+    elif cmd == "clear":
+        clear_all()
     else:
         print(f"unknown command: {cmd}")
