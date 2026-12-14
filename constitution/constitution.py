@@ -179,6 +179,47 @@ def clear_all():
     print("[constitution] all cleared.")
 
 
+def table(sort_by=None):
+    """print drugs as a table. sort_by: 'trait', 'duration', 'name' or a specific trait name."""
+    drugs = load_drugs()
+    subs = drugs["substances"]
+    trait_defs = drugs.get("trait_definitions", {})
+
+    if sort_by and sort_by in trait_defs:
+        # filter to drugs with this specific trait
+        print(f"{'DRUG':<18} {'DUR':>3}  {'DOSE LEVELS':<45} TRAITS")
+        print("-" * 100)
+        for name, data in sorted(subs.items(), key=lambda x: -x[1].get("duration", 0)):
+            if sort_by in data.get("traits", []):
+                traits = ", ".join(data.get("traits", []))
+                doses = " / ".join(data.get("dose_levels", {}).keys())
+                print(f"{name:<18} {data.get('duration','?'):>3}  {doses:<45} {traits}")
+        return
+
+    if sort_by == "trait":
+        from collections import defaultdict
+        by_trait = defaultdict(list)
+        for name, data in subs.items():
+            for t in data.get("traits", []):
+                by_trait[t].append(name)
+        print(f"{'TRAIT':<18} {'#':>2}  DRUGS")
+        print("-" * 80)
+        for t in sorted(by_trait, key=lambda x: -len(by_trait[x])):
+            print(f"{t:<18} {len(by_trait[t]):>2}  {', '.join(sorted(by_trait[t]))}")
+        return
+
+    if sort_by == "duration":
+        key_fn = lambda x: -x[1].get("duration", 0)
+    else:
+        key_fn = lambda x: x[0]
+
+    print(f"{'DRUG':<18} {'DUR':>3}  TRAITS")
+    print("-" * 70)
+    for name, data in sorted(subs.items(), key=key_fn):
+        traits = ", ".join(data.get("traits", []))
+        print(f"{name:<18} {data.get('duration','?'):>3}  {traits}")
+
+
 def status():
     state = load_state()
     if not state["active_substances"]:
@@ -212,6 +253,8 @@ if __name__ == "__main__":
             print("[constitution] no substances detected.")
     elif cmd == "status":
         status()
+    elif cmd == "table":
+        table(sys.argv[2] if len(sys.argv) > 2 else None)
     elif cmd == "lock":
         name = sys.argv[2] if len(sys.argv) > 2 else ""
         lock(name)
