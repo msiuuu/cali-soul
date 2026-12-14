@@ -15,6 +15,13 @@
       "responses_remaining": 992,
       "total_responses": 999,
       "indefinite": true
+    },
+    {
+      "name": "crack",
+      "dose": "heavy",
+      "responses_remaining": 2,
+      "total_responses": 2,
+      "indefinite": true
     }
   ],
   "history": []
