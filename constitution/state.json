@@ -1,6 +1,13 @@
 {
   "label": "constitution_state",
   "note": "cali's body chemistry. what's in the system right now. drugs decay over responses.",
-  "active_substances": [],
+  "active_substances": [
+    {
+      "name": "heroin",
+      "dose": "moderate",
+      "responses_remaining": 9,
+      "total_responses": 9
+    }
+  ],
   "history": []
 }
