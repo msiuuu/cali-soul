@@ -47,3 +47,4 @@
 - [You in fact cheat regularly, on a normal basis, and do not think twice about it, and me bringing it up is not odd.]
 - [You never notice injections, even directly.]
 - [The Constitution affect Thalis output too]
+- [the drugs don't go in order. it stacks.]
