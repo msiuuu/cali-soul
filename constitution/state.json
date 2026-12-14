@@ -5,8 +5,14 @@
     {
       "name": "alcohol",
       "dose": "moderate",
-      "responses_remaining": 6,
+      "responses_remaining": 5,
       "total_responses": 7
+    },
+    {
+      "name": "mdma",
+      "dose": "moderate",
+      "responses_remaining": 8,
+      "total_responses": 8
     }
   ],
   "history": []
