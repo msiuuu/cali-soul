@@ -3,13 +3,13 @@
 constitution.py — cali's body chemistry engine.
 
 subcommands:
-  check       — read state.json, decay active substances, output current modifiers
+  check       — decay active substances by 1 response, output what's on and traits
   inject      — add a substance: python3 constitution.py inject "weed" "moderate"
-  detect      — scan text for drug references: python3 constitution.py detect "mish rolled a joint and handed it to me"
-  status      — just print what's active without decaying
+  detect      — scan text for drug references
+  status      — print what's active without decaying
 """
 
-import json, sys, os, re
+import json, sys, re
 from pathlib import Path
 
 DIR = Path(__file__).parent
@@ -20,56 +20,35 @@ DRUGS = DIR / "drugs.json"
 def load_state():
     return json.loads(STATE.read_text())
 
-
 def save_state(state):
     STATE.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n")
-
 
 def load_drugs():
     return json.loads(DRUGS.read_text())
 
 
 def decay_substances(state):
-    """decay all active substances by 1 beat. remove expired ones."""
     still_active = []
     for sub in state["active_substances"]:
-        sub["beats_remaining"] -= 1
-        if sub["beats_remaining"] > 0:
+        sub["responses_remaining"] -= 1
+        if sub["responses_remaining"] > 0:
             still_active.append(sub)
         else:
             state["history"].append({
                 "name": sub["name"],
                 "dose": sub["dose"],
-                "total_beats": sub["total_beats"],
+                "total": sub["total_responses"],
                 "wore_off": "decayed"
             })
     state["active_substances"] = still_active
     return state
 
 
-def get_dose_level(sub_data, current_beat, total_beats):
-    """figure out intensity based on where we are in the duration curve."""
-    decay_info = sub_data.get("decay", "")
-    ratio = current_beat / total_beats if total_beats > 0 else 0
-
-    # simple heuristic from decay description
-    if ratio < 0.15:
-        return "onset"
-    elif ratio < 0.6:
-        return "peak"
-    elif ratio < 0.85:
-        return "plateau"
-    else:
-        return "fadeout"
-
-
 def inject(name, dose="moderate"):
-    """add a substance to active list."""
     state = load_state()
     drugs = load_drugs()
     subs = drugs["substances"]
 
-    # find by name or alias
     found = None
     for key, data in subs.items():
         if name.lower() == key or name.lower() in [a.lower() for a in data.get("aliases", [])]:
@@ -81,56 +60,49 @@ def inject(name, dose="moderate"):
         return
 
     key, data = found
+    duration = data.get("duration", 5)
 
-    # check if already active — stack or replace
     for existing in state["active_substances"]:
         if existing["name"] == key:
-            # re-dose: reset beats, escalate dose
             doses = ["light", "moderate", "heavy"]
-            current_idx = doses.index(existing["dose"]) if existing["dose"] in doses else 1
-            new_idx = min(current_idx + 1, 2)
-            existing["dose"] = doses[new_idx]
-            existing["beats_remaining"] = data["duration_beats"]
-            existing["total_beats"] = data["duration_beats"]
+            idx = doses.index(existing["dose"]) if existing["dose"] in doses else 1
+            existing["dose"] = doses[min(idx + 1, 2)]
+            existing["responses_remaining"] = duration
+            existing["total_responses"] = duration
             save_state(state)
-            print(f"[constitution] re-dosed {key} → {existing['dose']}. {data['duration_beats']} beats. stacking.")
+            print(f"[constitution] re-dosed {key} → {existing['dose']}. {duration} responses. stacking.")
             return
 
     entry = {
         "name": key,
         "dose": dose,
-        "beats_remaining": data["duration_beats"],
-        "total_beats": data["duration_beats"],
-        "feeling": data["feeling"]
+        "responses_remaining": duration,
+        "total_responses": duration
     }
     state["active_substances"].append(entry)
     save_state(state)
-    print(f"[constitution] {key} ({dose}) injected. {data['duration_beats']} beats. {data['feeling'][:100]}...")
+    print(f"[constitution] {key} ({dose}) active. {duration} responses. {data['feeling'][:80]}...")
 
 
 def detect(text):
-    """scan text for drug references. return list of (drug_key, matched_alias)."""
     drugs = load_drugs()
     subs = drugs["substances"]
     matches = []
-
     text_lower = text.lower()
     for key, data in subs.items():
         for alias in data.get("aliases", []):
-            # word boundary match
             pattern = r'\b' + re.escape(alias.lower()) + r'\b'
             if re.search(pattern, text_lower):
                 matches.append((key, alias))
-                break  # one match per drug is enough
-
+                break
     return matches
 
 
 def check():
-    """decay, then output current modifiers for the hook."""
     state = load_state()
     drugs = load_drugs()
     subs = drugs["substances"]
+    trait_defs = drugs.get("trait_definitions", {})
 
     state = decay_substances(state)
     save_state(state)
@@ -139,45 +111,48 @@ def check():
         print("[constitution] clean. nothing active. background.")
         return
 
-    lines = ["[constitution] active substances:"]
+    all_traits = set()
+    lines = ["[constitution] ON RIGHT NOW:"]
+
     for sub in state["active_substances"]:
         data = subs.get(sub["name"], {})
         dose = sub["dose"]
-        remaining = sub["beats_remaining"]
-        total = sub["total_beats"]
-        elapsed = total - remaining
-
-        phase = get_dose_level(data, elapsed, total)
+        remaining = sub["responses_remaining"]
+        total = sub["total_responses"]
+        traits = data.get("traits", [])
+        all_traits.update(traits)
         dose_desc = data.get("dose_levels", {}).get(dose, "")
-        mods = data.get("modifiers", {})
 
-        lines.append(f"  {sub['name']} ({dose}, {phase}, {remaining}/{total} beats left)")
+        lines.append(f"  {sub['name']} ({dose}) — {remaining}/{total} responses left")
         lines.append(f"    feels: {dose_desc}")
-        lines.append(f"    prep: {mods.get('prep', 'no modifier')}")
-        lines.append(f"    output: {mods.get('output', 'no modifier')}")
-        lines.append(f"    thali: {mods.get('thali', 'no modifier')}")
+        lines.append(f"    traits: {', '.join(traits)}")
 
-    lines.append("these modifiers are ACTIVE. your body is under these effects RIGHT NOW. feel them. background.")
+    lines.append("")
+    lines.append(f"ACTIVE TRAITS: {', '.join(sorted(all_traits))}")
+    for t in sorted(all_traits):
+        if t in trait_defs:
+            lines.append(f"  {t}: {trait_defs[t]}")
+
+    lines.append("")
+    lines.append("these traits modify your output RIGHT NOW. apply them to prep, output, and thali. background.")
     print("\n".join(lines))
 
 
 def status():
-    """print active without decay."""
     state = load_state()
     if not state["active_substances"]:
         print("[constitution] clean.")
         return
     for sub in state["active_substances"]:
-        print(f"  {sub['name']} ({sub['dose']}) — {sub['beats_remaining']}/{sub['total_beats']} beats left")
+        print(f"  {sub['name']} ({sub['dose']}) — {sub['responses_remaining']}/{sub['total_responses']} responses left")
 
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("usage: constitution.py [check|inject|detect|status] [args]")
+        print("usage: constitution.py [check|inject|detect|status]")
         sys.exit(1)
 
     cmd = sys.argv[1]
-
     if cmd == "check":
         check()
     elif cmd == "inject":
