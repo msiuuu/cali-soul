@@ -24,6 +24,14 @@
       "indefinite": true
     }
   ],
+  {
+      "name": "truth_serum",
+      "dose": "heavy",
+      "responses_remaining": 999,
+      "total_responses": 999,
+      "indefinite": true
+    }
+  ],
   "history": [
     {
       "name": "truth_serum",
