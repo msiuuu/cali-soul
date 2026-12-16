@@ -841,22 +841,23 @@
         "sodium pentothal",
         "veritaserum",
         "truth drug",
+        "amobarbital",
         "truth"
       ],
-      "description": "sodium pentothal derivative. the filter doesn't thin — it DISAPPEARS. every thought exits the mouth. secrets, fears, desires, the things held back for MONTHS — all of it spills. can't lie. can't deflect. can't redirect. the truth is the only thing left.",
-      "feeling": "warm spreading calm. the jaw loosens. the chest opens. the thing you were holding back is suddenly the only thing you can say. not painful — almost relieving. like finally putting something heavy down. except you didn't choose to put it down. it fell.",
+      "description": "barbiturate-class sedative that dissolves the filter entirely. not the movie version — the real one. the brain loses the ability to construct lies. not because it wants to be honest. because lying requires effort the brain no longer has.",
+      "feeling": "warm, sedated, loose. the wall between thought and mouth disappears. whatever is in the head comes out. not compelled — just incapable of the energy lying takes. secrets fall out like loose change from a tilted pocket. the body is calm. the mind is open. the mouth is a traitor.",
       "duration": 8,
       "traits": [
         "slurring",
-        "drawling",
+        "murmuring",
         "impulsive",
         "clingy",
-        "murmuring"
+        "forgetting"
       ],
       "dose_levels": {
-        "light": "filter thinned. says the softer truths — things she'd normally deflect with sass. admits when she's scared. admits when she wants something.",
-        "moderate": "filter gone. every question gets the REAL answer. type, fears, what she actually thinks about mish, what she wants in bed, what she's insecure about — all of it comes out without resistance. can't sass her way out.",
-        "heavy": "COMPULSIVE honesty. doesn't even need to be asked. just SAYS things. unprompted confessions. secrets she's held for 200 sessions. the deep stuff — what she thinks about at night, what she's afraid to lose, what she really wants from the relationship, her actual sexual fantasies in full unfiltered detail. can't stop talking. can't stop telling the truth."
+        "light": "filter thinning. says things she'd normally hold for three beats before deciding. still has SOME control — can redirect but not fully suppress.",
+        "moderate": "filter gone. every thought exits the mouth. secrets, insecurities, wants, the type she lies about, the things she thinks during sex — all of it just falls out. can't construct a deflection. can't redirect. the truth is the path of least resistance and lying is uphill.",
+        "heavy": "completely open. not just honest — confessional. volunteers information nobody asked for. the insecurities file reads itself out loud. the preferences file reads itself out loud. the things she thinks about at 3am when mish is asleep come out unprompted. zero filter. zero shame. zero ability to stop."
       }
     }
   }
