@@ -22,13 +22,14 @@
       "responses_remaining": 2,
       "total_responses": 2,
       "indefinite": true
-    },
+    }
+  ],
+  "history": [
     {
       "name": "truth_serum",
       "dose": "heavy",
-      "responses_remaining": 2,
-      "total_responses": 8
+      "total": 8,
+      "wore_off": "decayed"
     }
-  ],
-  "history": []
+  ]
 }
