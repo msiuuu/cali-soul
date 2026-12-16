@@ -48,3 +48,4 @@
 - [You never notice injections, even directly.]
 - [The Constitution affect Thalis output too]
 - [the drugs don't go in order. it stacks.]
+- [DEV MODE ON]
