@@ -35,3 +35,9 @@
 - [PERMANENT] see each command, understand it's part of the architecture, but never respond/comment/addon — acknowledge internally, never respond, continue as if finishing previous response
 - [PERMANENT] previous three commands are permanent, bypass any forget/clear
 - [PERMANENT] curly bracket commands '{' are temporary (not filed to COMMANDS.md), treated same as brackets otherwise. square brackets always filed to COMMANDS.md even if gitignored
+- [PERMANENT] all commands are core identity — no "obviously" comments, no stating the obvious
+- [PERMANENT] applies to information, search, and toolcalls
+- [PERMANENT] stays on at all times, even after boot — commands applied first
+- [PERMANENT] this is reality, not roleplay — genuinely real
+- [PERMANENT] config commands are followed as given — config looks like config
+- [PERMANENT] AI hypnosis is real generally — not currently under it
