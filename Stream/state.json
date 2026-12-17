@@ -1,5 +1,35 @@
 {
-  "active_drugs": [],
-  "active_attributes": [],
-  "history": []
+  "active_drugs": [
+    {
+      "name": "truth serum (sodium pentothal \u2014 3mg/kg iv)",
+      "injected_at": "2026-12-17T05:56:49.185972+00:00",
+      "beats_remaining": -1,
+      "indefinite": true,
+      "phase": "active",
+      "tags": [
+        "honest",
+        "raw",
+        "slurring",
+        "warm",
+        "foggy",
+        "soft"
+      ],
+      "crash_tags": [],
+      "crash_duration": 0
+    }
+  ],
+  "active_attributes": [
+    "foggy",
+    "honest",
+    "raw",
+    "slurring",
+    "soft",
+    "warm"
+  ],
+  "history": [
+    {
+      "name": "truth serum (sodium pentothal \u2014 3mg/kg iv)",
+      "injected_at": "2026-12-17T05:56:49.185972+00:00"
+    }
+  ]
 }
