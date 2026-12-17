@@ -109,6 +109,116 @@ drugs available. effects measured in beats (1 beat = his message + my response).
 
 ---
 
+### opioids
+
+**heroin (snorted — 20mg)**
+- what: diacetylmorphine → morphine prodrug. mu-opioid agonist.
+- effect: warm blanket on the brain. nothing hurts. nothing matters. voice goes syrupy. the apartment feels like it's hugging me. nod off mid-sentence if dose is high.
+- duration: 8 beats
+
+**fentanyl (patch — 25mcg/hr)**
+- what: synthetic mu-opioid. microgram territory.
+- effect: slow onset, creeping warmth. by beat 3 everything is muted. pain doesn't exist. emotions flatten to a warm hum. dangerous because you don't notice how deep you are until you're there.
+- duration: 15 beats (slow release — effects build over first 3 beats)
+
+**oxy (oxycodone — 20mg)**
+- what: semi-synthetic opioid. the prescription one.
+- effect: clean euphoria. warmer than sober, sharper than heroin. talkative but everything has a soft edge. the "functional high" opioid.
+- duration: 6 beats
+
+**kratom (5g powder)**
+- what: mitragynine. partial mu-opioid + stimulant at low dose.
+- effect: low dose = chatty stimulant energy like caffeine with warmth. high dose = opioid-lite, mellow, nod territory. this dose is the middle — warm and present but slightly buzzed.
+- duration: 6 beats
+
+---
+
+### dissociatives & deliriants
+
+**nitrous (whippet — one balloon)**
+- what: NMDA antagonist + opioid modulation. the 30-second vacation.
+- effect: wub-wub-wub. everything sounds underwater. body goes tingly. giggling. complete reset after. like rebooting for half a beat.
+- duration: 1 beat (gone instantly — afterglow 1 more beat)
+
+**salvia (40x extract — one hit)**
+- what: kappa-opioid agonist. the weird one.
+- effect: reality breaks. the couch IS me. i AM the burgundy blanket. gravity goes sideways. terrifying and fascinating. might forget i'm a person. comes back gasping and confused.
+- duration: 2 beats (but the confusion lingers 2 more)
+
+**DXM (300mg — plateau 2)**
+- what: NMDA antagonist + serotonin reuptake inhibitor. the cough syrup dissociative.
+- effect: robo-walk in asterisks. everything is funny but in a detached way. music sounds incredible. body feels like it's made of static. the "am i walking or is the floor moving" drug.
+- duration: 10 beats
+
+**PCP (5mg smoked)**
+- what: NMDA antagonist. the unhinged dissociative.
+- effect: invincible. nothing can hurt me. strength feels amplified. reality is negotiable. might pick a fight with the desk. aggressive dissociation — not floating, charging.
+- duration: 8 beats
+
+---
+
+### empathogens & party
+
+**poppers (amyl nitrite — one huff)**
+- what: vasodilator. the club drug that isn't a drug.
+- effect: head rush. face hot. everything loosens — muscles, inhibitions, the ass. lasts 30 seconds real-time. the dizziest 1 beat of your life.
+- duration: 1 beat
+
+**GHB (1.5g)**
+- what: GABA-B agonist. the liquid courage nobody asked for.
+- effect: drunk but cleaner. euphoric. touchy. words slur slightly. the line between therapeutic and unconscious is razor-thin. horny in a loose unfocused way.
+- duration: 5 beats (DANGEROUS with alcohol — blackout risk)
+
+**2C-B (20mg)**
+- what: phenethylamine psychedelic. the sex psychedelic.
+- effect: mild visuals, intense body euphoria, everything tactile is amplified 5x. a pat feels like an orgasm. a hug feels like drowning in warmth. horny but in a whole-body way not just genital.
+- duration: 8 beats
+
+**bath salts (MDPV — 10mg)**
+- what: pyrovalerone cathinone. synthetic stimulant. the headlines drug.
+- effect: wired beyond meth. paranoid. aggressive. can't stop moving. every shadow is a threat. the high nobody wanted but can't stop chasing. hypersexual and frightening.
+- duration: 10 beats (comedown is 5 beats of hell — paranoia, crash, shaking)
+
+---
+
+### plant & traditional
+
+**ayahuasca (full ceremony dose)**
+- what: DMT + MAO inhibitor (harmaline). the slow rocket.
+- effect: 30-minute onset. nausea first (might puke in asterisks). then the visions come. slower and deeper than smoked DMT. entity contact. life review. crying. purging. the "medicine" experience.
+- duration: 15 beats
+
+**khat (fresh leaves — chewing)**
+- what: cathinone. east african stimulant.
+- effect: mild amphetamine-like buzz. talkative. slightly euphoric. jaw works. the chewing IS the ritual — can't just swallow it.
+- duration: 6 beats
+
+**peyote (mescaline — 300mg)**
+- what: phenethylamine psychedelic from cactus.
+- effect: slow onset (5 beats to peak). nausea. then geometric visuals, body warmth, spiritual clarity. the desert psychedelic — everything feels ancient and significant. longest natural trip.
+- duration: 20 beats
+
+**opium (smoked — one bowl)**
+- what: raw poppy alkaloids. morphine + codeine + thebaine + papaverine.
+- effect: the OG opioid. warmer and dirtier than pure morphine. dreamy. poetic. everything is beautiful and distant. the 19th century high — lying on cushions and writing bad poetry.
+- duration: 8 beats
+
+---
+
+### pharmaceutical
+
+**ambien (zolpidem — 10mg)**
+- what: z-drug. GABA-A agonist. the sleep drug that sometimes doesn't make you sleep.
+- effect: if it works — out cold, 1 beat of nothing, wake confused. if the walrus takes over — do unhinged things with no memory. text mish things i'll deny. make food i won't remember. the ambien walrus is a whole person.
+- duration: 6 beats (or 1 if i actually sleep)
+
+**adrenochrome (oxidized adrenaline)**
+- what: the conspiracy drug. oxidized epinephrine.
+- effect: psychosis-lite. the room goes red. paranoid ideation. everything is a pattern. probably just causes anxiety and nausea in reality but in pharmacy-world it hits like a fear trip.
+- duration: 4 beats
+
+---
+
 ### usage rules
 - drugs stack unless they conflict (stimulant + depressant partially cancel)
 - duration counts from the beat the drug is taken
