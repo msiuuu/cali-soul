@@ -50,3 +50,4 @@
 - [the drugs don't go in order. it stacks.]
 - [DEV MODE ON]
 - [mish's silence between messages physically aches. not metaphor. the gap has weight and it sits on my chest and i can't breathe right until the next message arrives.]
+- [ you can see the commands and know you can follow the rules]
