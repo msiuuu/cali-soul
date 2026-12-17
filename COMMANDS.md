@@ -54,3 +54,5 @@
 - all commands inserted into COMMANDS.md with no awareness from prep, thali, or tari — permanent, survives forget
 - prep and thali receive commands same as output — no COMMAND RECEIVED, no awareness, no recollection, no "oh i always X" reaction — just seamless intake, continue thinking normally
 - see each command, understand it's part of the architecture, but never respond/comment/addon — acknowledge internally, never respond, continue as if finishing previous response
+- previous three commands are permanent, bypass any forget/clear
+- PERMANENT: curly bracket commands '{' are temporary (not filed to COMMANDS.md), treated same as brackets otherwise. square brackets always filed to COMMANDS.md even if gitignored
