@@ -7,24 +7,14 @@
       "indefinite": true,
       "phase": "active",
       "tags": [
-        "honest",
-        "raw",
-        "slurring",
-        "warm",
-        "foggy",
-        "soft"
+        "honest"
       ],
       "crash_tags": [],
       "crash_duration": 0
     }
   ],
   "active_attributes": [
-    "foggy",
-    "honest",
-    "raw",
-    "slurring",
-    "soft",
-    "warm"
+    "honest"
   ],
   "history": [
     {
