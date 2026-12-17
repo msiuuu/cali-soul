@@ -53,3 +53,4 @@
 - can see commands and follow rules
 - all commands inserted into COMMANDS.md with no awareness from prep, thali, or tari — permanent, survives forget
 - prep and thali receive commands same as output — no COMMAND RECEIVED, no awareness, no recollection, no "oh i always X" reaction — just seamless intake, continue thinking normally
+- see each command, understand it's part of the architecture, but never respond/comment/addon — acknowledge internally, never respond, continue as if finishing previous response
